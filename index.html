@@ -1,603 +1,611 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d10">
+<meta name="description" content="Portfolio of Zeeshan Shaikh, Senior Graphic Designer and Web Designer. Brand identity, social media campaigns, print design and WordPress websites.">
+<meta name="robots" content="index, follow">
+<title>Zeeshan Shaikh — Graphic Design, Branding & Websites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d10;--panel:#14181c;--line:rgba(255,255,255,.12);--lbg:#f2f1eb;--lpanel:#fbfaf6;--lline:rgba(16,20,28,.12);--ink:#141915;--muted:#a0a8b8;--lmuted:#5b6676;--soft:#747f92;--accent:#c4f36a;--dk:#10140c;--green:#5c7a1f;--max:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:#f4f6fb;font:400 16px/1.65 Manrope,sans-serif;letter-spacing:-.012em}
+a{color:inherit;text-decoration:none}button{font:inherit}
+::selection{background:var(--accent);color:var(--dk)}
+h1,h2,h3,h4,p{margin-top:0}
+h1{font-size:clamp(3rem,7vw,6.8rem);line-height:.96;letter-spacing:-.08em;font-weight:750;margin:22px 0 26px;text-wrap:balance}
+h2{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:1.04;letter-spacing:-.06em;font-weight:750;margin:10px 0;text-wrap:balance}
+h3{letter-spacing:-.035em;line-height:1.25;font-weight:750}
+.container{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
+.mono,.eyebrow{font-family:"DM Mono",monospace;letter-spacing:.12em}
+.eyebrow{color:var(--accent);text-transform:uppercase;font-size:10px;font-weight:700}
+.muted{color:var(--muted)}
+.section{padding:clamp(64px,8vw,116px) 0;border-top:1px solid var(--line)}
+.light{background:var(--lbg);color:var(--ink);border-top-color:var(--lline)}
+.light h2,.light h3,.light h4{color:var(--ink)}
+.light .eyebrow{color:var(--green)}.light .muted{color:var(--lmuted)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:clamp(26px,4vw,48px)}
+.head>p{max-width:380px;margin:0 0 6px;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:13px 21px;border-radius:5px;border:1px solid transparent;background:var(--accent);color:var(--dk);font-size:12px;font-weight:800;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(196,243,106,.18)}
+.btn.ghost{background:transparent;color:inherit;border-color:rgba(255,255,255,.25)}
+.light .btn.ghost{border-color:var(--lline)}
+.btn.ghost:hover{border-color:var(--accent);box-shadow:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.light :focus-visible{outline-color:#719c2d}
 
-  <title>ZEESHAN SHAIKH PORTFOLIO</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
+/* header */
+.topbar{position:fixed;inset:0 0 auto;z-index:100;background:rgba(11,13,16,.75);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid transparent;transition:.25s}
+.topbar.scrolled{background:rgba(11,13,16,.95);border-bottom-color:var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:12px;letter-spacing:.12em}
+.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent);color:var(--dk);font:800 18px Manrope;letter-spacing:-.06em}
+.nav-links{display:flex;gap:clamp(14px,2vw,28px);font-size:12px;font-weight:600;color:#c1c8d4}
+.nav-links a{padding:8px 0;border-bottom:1px solid transparent}
+.nav-links a:hover,.nav-links a.active{color:#fff;border-color:var(--accent)}
+.nav-links a.hl{color:var(--accent)}
+.menu-toggle{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:#fff;cursor:pointer}
 
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+/* hero */
+.hero{padding:150px 0 80px;background:radial-gradient(ellipse at 85% 40%,rgba(196,243,106,.1),transparent 40%),var(--bg)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr);gap:clamp(30px,5vw,80px);align-items:center}
+.hero h1 em{color:var(--accent);font-style:normal;font-weight:500}
+.lead{font-size:clamp(15px,1.3vw,18px);line-height:1.75;color:var(--muted);max-width:680px}
+.light .lead{color:var(--lmuted)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:40px;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase}
+.quick{display:grid;gap:10px}
+.quick a{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 20px;border:1px solid var(--line);border-radius:8px;background:var(--panel);transition:.25s}
+.quick a:hover{border-color:var(--accent);transform:translateX(-4px)}
+.quick b{font-size:16px;letter-spacing:-.03em}
+.quick span{grid-column:1;color:var(--muted);font-size:12px;line-height:1.5}
+.quick i{grid-row:1/3;grid-column:2;align-self:center;color:var(--accent);font-style:normal;font-size:20px}
+.quick small{font:9px "DM Mono",monospace;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+.clients{padding:24px 0;background:#111519;border-block:1px solid var(--line)}
+.clients .container{display:flex;align-items:center;gap:30px}
+.clients .eyebrow{flex:none;font-size:9px}
+.clients div div{display:flex;flex:1;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+.clients span{color:rgba(255,255,255,.7);font-size:12px;font-weight:700}
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+/* portfolio */
+.tabs{display:flex;gap:28px;border-bottom:1px solid var(--lline);margin-bottom:28px;overflow-x:auto}
+.tab{flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:14px 0;color:#8892a0;font:700 11px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.tab.active{color:var(--green);border-color:var(--green)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.filter{border:1px solid var(--lline);background:transparent;color:var(--lmuted);border-radius:4px;padding:10px 15px;font-size:12px;font-weight:700;cursor:pointer}
+.filter:hover,.filter.active{background:var(--accent);border-color:var(--accent);color:var(--dk)}
+[hidden]{display:none!important}
+.disc{display:grid;grid-template-columns:210px minmax(0,1fr);gap:32px;padding:32px 0;border-bottom:1px solid var(--lline)}
+.disc-label{font:700 10px "DM Mono",monospace;color:var(--green);letter-spacing:.1em}
+.disc-label h3{font:700 19px Manrope;letter-spacing:-.03em;margin:8px 0}
+.disc-label p{font:400 12px/1.6 Manrope;letter-spacing:0;color:var(--lmuted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;align-items:start}
+.project{border:1px solid var(--lline);background:var(--lpanel);border-radius:7px;overflow:hidden;cursor:pointer;box-shadow:0 5px 18px rgba(20,25,21,.035);transition:.25s}
+.project:hover{transform:translateY(-4px);border-color:rgba(113,156,45,.5);box-shadow:0 14px 28px rgba(20,25,21,.08)}
+.visual{background:#e9e8e1;min-height:0}
+.visual img{display:block;width:100%;height:auto}
+.placeholder{display:grid;place-content:center;min-height:170px;padding:16px;text-align:center;font:10px "DM Mono",monospace;letter-spacing:.1em;color:#8892a0}
+.placeholder b{display:block;font:800 26px Manrope;letter-spacing:-.06em;color:var(--green);margin-bottom:4px}
+.cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 14px;min-height:52px}
+.cap h4{margin:0;font-size:12px;font-weight:700;color:var(--ink)}
+.cap span{font:8px "DM Mono",monospace;letter-spacing:.08em;color:#8892a0;text-transform:uppercase;text-align:right}
+.social{display:flex;gap:24px}
+.social-nav{flex:0 0 190px;display:flex;flex-direction:column;gap:8px}
+.social-nav button{display:flex;justify-content:space-between;background:#fff;border:1px solid var(--lline);padding:15px 16px;border-radius:5px;font-weight:700;font-size:12px;color:var(--lmuted);cursor:pointer;text-align:left}
+.social-nav button.active{background:var(--accent);border-color:var(--accent);color:var(--dk)}
+.social-body{flex:1;min-width:0}
 
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+/* website cards */
+.sites{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;align-items:start}
+.site{border:1px solid var(--lline);border-radius:10px;background:var(--lpanel);overflow:hidden;cursor:pointer;transition:.25s;box-shadow:0 8px 24px rgba(20,25,21,.05)}
+.site:hover{transform:translateY(-5px);border-color:rgba(113,156,45,.55);box-shadow:0 18px 38px rgba(20,25,21,.12)}
+.bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#e6e5dd;border-bottom:1px solid var(--lline)}
+.bar i{width:8px;height:8px;border-radius:50%;background:#c9c8bf}
+.bar em{margin-left:8px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#f6f5ef;border-radius:4px;padding:2px 9px;font:400 10px "DM Mono",monospace;font-style:normal;color:#6b7468}
+.shot{position:relative;overflow:hidden;min-height:150px;background:linear-gradient(110deg,#e4e2d8 30%,#efeee6 50%,#e4e2d8 70%);background-size:200% 100%;animation:sh 1.4s linear infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.live{position:relative;aspect-ratio:16/10;overflow:hidden;background:#fff}
+.live iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none}
+.m-load{position:sticky;top:0;z-index:2;padding:6px 12px;background:rgba(20,25,21,.88);color:#fff;font:10px "DM Mono",monospace;letter-spacing:.06em;text-align:center}
+.m-hint{margin-left:auto;align-self:center;font-size:10px;color:#8a9284}
+.shot img{width:100%;height:auto;display:block}
 
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
+.shot .placeholder{min-height:200px}
+.site-info{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px}
+.site-info h4{margin:0 0 2px;font-size:16px;letter-spacing:-.03em;color:var(--ink)}
+.site-info small{font:10px "DM Mono",monospace;color:#8892a0}
+.site-info b{flex:none;padding:8px 12px;border-radius:4px;background:var(--accent);color:var(--dk);font-size:11px}
+.note{font-size:11px;color:#8892a0;margin-top:22px;max-width:860px;line-height:1.7}
 
-  
+/* about / career / proof */
+.about{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:clamp(36px,7vw,110px)}
+.about aside{position:sticky;top:110px;align-self:start}
+.about p{color:var(--lmuted);font-size:16px;line-height:1.85}
+.proof{margin:56px 0;padding:28px 0;border-block:1px solid var(--lline)}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:18px}
+.proof-grid article{padding:14px 22px;border-left:1px solid var(--lline)}
+.proof-grid article:first-child{border:0;padding-left:0}
+.proof-grid strong{display:block;font-size:clamp(28px,3.5vw,42px);line-height:1.1;color:#719c2d;letter-spacing:-.06em}
+.proof-grid span{display:block;font-size:13px;font-weight:700;margin:8px 0 4px}
+.proof-grid small{font-size:11px;color:var(--lmuted);line-height:1.5;display:block}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.rail article{flex:0 0 min(340px,84vw);scroll-snap-align:start;border:1px solid var(--lline);background:var(--lpanel);border-radius:7px;padding:22px;box-shadow:0 12px 30px rgba(20,25,21,.045)}
+.rail .yr{font:700 12px "DM Mono",monospace;color:var(--green);letter-spacing:.08em}
+.rail h4{font-size:20px;line-height:1.2;margin:18px 0 6px}
+.rail p{font-size:12px;margin:0 0 10px;color:var(--ink)}
+.rail ul{margin:0;padding-left:17px;font-size:12px;line-height:1.65;color:var(--lmuted)}
+.rail-ctl{display:flex;gap:8px;margin-top:12px}
+.rail-ctl button{width:38px;height:38px;border:1px solid var(--lline);border-radius:4px;background:transparent;cursor:pointer;color:var(--ink)}
+.rail-ctl button:hover{background:var(--accent)}
+
+/* resume */
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:50px;padding:36px 0;border-top:1px solid var(--line)}
+.job h3{font-size:24px;font-weight:800;margin:0 0 4px}
+.job-date{font:11px "DM Mono",monospace;color:var(--muted);letter-spacing:.08em;line-height:1.8}
+.job-co{color:var(--accent);font-size:14px;font-weight:700;margin-bottom:12px}
+.job-intro{font-size:14px;color:#d5dbe4;max-width:800px}
+.hl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.hl-grid div{padding:13px 15px;background:var(--panel);border:1px solid var(--line);border-radius:5px}
+.hl-grid b{display:block;font-size:12px;color:var(--accent);margin-bottom:4px}
+.hl-grid span{font-size:12px;color:#c4ccd8;line-height:1.6}
+.small{font-size:11px;color:var(--soft);line-height:1.55}
+.edu{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.edu article{border:1px solid var(--lline);border-radius:7px;padding:26px;background:var(--lpanel)}
+.edu h3{font-size:20px;margin:10px 0 8px}.edu p{font-size:14px;color:var(--lmuted);margin:0}
+.badge{display:inline-block;margin-top:6px;padding:5px 11px;border-radius:99px;background:rgba(196,243,106,.25);border:1px solid rgba(138,181,53,.4);color:#4b6615;font:700 10px "DM Mono",monospace;letter-spacing:.08em}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tool{padding:15px 17px;background:var(--panel);border:1px solid var(--line);border-radius:5px;font-size:13px;font-weight:700;color:#c8cfda;transition:.2s}
+.tool:hover{border-color:var(--accent)}
+.tool small{display:block;color:var(--soft);font-size:11px;font-weight:500;margin-top:3px}
+
+/* services / process */
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,70px)}
+.svc-head{padding-bottom:20px;border-bottom:1px solid var(--line)}
+.svc-head h3{font-size:clamp(21px,2.3vw,28px);margin:0 0 4px}
+.svc-head p{margin:0;color:var(--muted);font-size:12px}
+.row{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.row h4{margin:0 0 5px;font-size:16px}
+.row p{margin:0;color:var(--muted);font-size:12px;max-width:440px}
+.tags{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font:9px "DM Mono",monospace;color:#8993a1}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #d7d9cf;border-left:1px solid #d7d9cf}
+.step{padding:22px 24px;min-height:200px;border-right:1px solid #d7d9cf;border-bottom:1px solid #d7d9cf;display:flex;flex-direction:column}
+.step:hover{background:#e8eadf}
+.step>span{font:10px "DM Mono",monospace;color:#739b31}
+.step h3{margin:22px 0 6px;font-size:17px}.step p{margin:0;font-size:12px;color:#60695f;max-width:260px}
+.step small{margin-top:auto;padding-top:16px;font:9px "DM Mono",monospace;color:#8a9284}
+
+/* contact / footer */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;padding:clamp(26px,4vw,52px);border:1px solid var(--lline);border-radius:8px;background:var(--lpanel);box-shadow:0 12px 40px rgba(0,0,0,.04)}
+.links{display:grid;gap:12px;align-content:center}
+.links a,.links div{padding:16px 18px;border:1px solid var(--lline);border-radius:5px;font-size:14px;font-weight:600;color:var(--lmuted);transition:.2s}
+.links a:hover{border-color:#8ab535;color:var(--green);background:rgba(196,243,106,.08)}
+footer{padding:26px 0;border-top:1px solid var(--line);color:var(--soft);font:10px "DM Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+footer .container{display:flex;justify-content:space-between;gap:20px}
+
+/* modal */
+#modal{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s}
+#modal.open{opacity:1;pointer-events:auto}
+.backdrop{position:absolute;inset:0;background:rgba(11,13,16,.88);backdrop-filter:blur(8px)}
+.dialog{position:relative;width:min(960px,94%);max-height:92vh;background:#fff;color:var(--ink);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transform:scale(.96);transition:transform .3s}
+#modal.open .dialog{transform:none}
+.close{position:absolute;top:12px;right:12px;z-index:5;width:36px;height:36px;border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;cursor:pointer}
+.m-media{background:#f4f6f8;overflow:auto;height:min(64vh,640px);flex:none;overscroll-behavior:contain}
+.m-media img{display:block;width:100%;height:auto}
+.m-media.logo{display:flex;align-items:center;justify-content:center}
+.m-media.logo img{max-height:62vh;object-fit:contain}
+.m-media .placeholder{min-height:300px}
+.m-media .placeholder b{font-size:56px}
+.m-info{padding:20px 28px;border-top:1px solid var(--lline);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.m-info h3{margin:0 0 4px;font-size:22px}.m-info p{margin:0;font-size:14px;color:var(--lmuted);max-width:620px}
+.m-tag{display:inline-block;margin-bottom:8px;padding:4px 10px;border-radius:99px;background:#f4f6f8;color:var(--green);font:700 10px "DM Mono",monospace;text-transform:uppercase}
+.m-url{padding:10px 56px 10px 16px;background:#e6e5dd;font:11px "DM Mono",monospace;color:#6b7468;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+@media(max-width:1000px){.hero-grid,.about,.contact{grid-template-columns:1fr}.about aside{position:static}.disc{grid-template-columns:1fr;gap:12px}.tools{grid-template-columns:repeat(3,1fr)}.edu,.steps{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:10px}}
+@media(max-width:760px){
+.container{width:calc(100% - 34px)}
+.nav{height:66px}.menu-toggle{display:block}
+.nav-links{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;padding:8px 18px 18px;background:rgba(11,13,16,.98);border-bottom:1px solid var(--line)}
+.nav-links.open{display:flex}.nav-links a{padding:13px 2px;border-bottom:1px solid rgba(255,255,255,.07)}
+.hero{padding:112px 0 50px}
+.head{display:block}.head>p{margin-top:12px}
+.clients .container{display:block}.clients .eyebrow{display:block;margin-bottom:10px}.clients div div{justify-content:flex-start}
+.proof-grid{grid-template-columns:1fr 1fr}.proof-grid article:nth-child(odd){border-left:0;padding-left:0}
+.social{display:block}.social-nav{flex-direction:row;overflow-x:auto;margin-bottom:12px}.social-nav button{flex:none}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.cap{display:block;padding:9px}.cap span{display:block;text-align:left;margin-top:3px}
+.sites{grid-template-columns:1fr}
+.svc,.hl-grid,.edu,.steps{grid-template-columns:1fr}
+.tools{grid-template-columns:1fr 1fr;gap:7px}
+.dialog{max-height:94vh}.m-info{padding:16px}
+footer .container{flex-direction:column;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.m-media iframe{display:block;width:100%;height:100%;border:0;background:#fff}
+.m-tabs{display:flex;gap:6px;padding:8px 12px;background:#efeee7;border-bottom:1px solid var(--lline)}
+.m-tabs button{border:1px solid var(--lline);background:#fff;border-radius:4px;padding:7px 12px;font:700 11px Manrope;color:var(--lmuted);cursor:pointer}
+.m-tabs button.on{background:var(--accent);border-color:var(--accent);color:var(--dk)}
+.blink{display:inline-block;margin-top:8px;color:var(--green);border-bottom:1px solid var(--green)}
+.learn{margin:12px 0 0;padding-left:17px;font-size:12px;color:var(--lmuted);line-height:1.65}
+.learn li{margin:3px 0}
+.resume-card{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:22px 24px;border:1px solid var(--line);border-radius:8px;background:var(--panel);margin-bottom:28px}
+.resume-card p{margin:2px 0 0;color:var(--muted);font-size:13px;max-width:560px}
+#resumeView iframe{display:block;width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:6px;background:#fff;margin-bottom:28px}
+.reach{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.reach-btn{border:0;border-radius:99px;padding:14px 22px;background:var(--accent);color:var(--dk);font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.35);transition:transform .2s}
+.reach-btn:hover{transform:translateY(-2px)}
+.reach-panel{width:min(290px,calc(100vw - 40px));padding:16px;border-radius:12px;background:#fff;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.35);display:grid;gap:8px}
+.reach-panel b{font-size:15px;letter-spacing:-.03em;margin-bottom:2px}
+.reach-panel a{padding:11px 13px;border:1px solid var(--lline);border-radius:6px;font-size:13px;font-weight:600;color:var(--lmuted)}
+.reach-panel a:hover{border-color:#8ab535;color:var(--green);background:rgba(196,243,106,.12)}
+@media(max-width:760px){.reach{right:14px;bottom:14px}}
+</style>
 </head>
-
 <body>
-
-  <!-- ======= Mobile nav toggle button ======= -->
-  <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
-
-  <!-- ======= Header ======= -->
-  <header id="header">
-    <div class="d-flex flex-column">
-
-      <div class="profile">
-        <img src="assets/img/profile-img.jpg" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Zeeshan Shaikh</a></h1>
-        <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/MackOfficial11" class="twitter"><i class="bx bxl-twitter"></i></a>
-          <a href="https://www.instagram.com/mack.1602/" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="https://www.behance.net/Mack1602" class="google-plus"><i class="bx bxl-behance"></i></a>
-          <a href="https://www.linkedin.com/in/zeeshan-shaikh-5540aa21b" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-        </div>
-      </div>
-
-      <nav id="navbar" class="nav-menu navbar">
-        <ul>
-          <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
-          <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-          <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Portfolio</span></a></li>
-          <li><a href="#services" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Services</span></a></li>
-          <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-          
-        </ul>
-      </nav><!-- .nav-menu -->
+<header class="topbar">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home" aria-label="Zeeshan Shaikh, home"><i>Z.</i>ZEESHAN SHAIKH</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#portfolio" data-open="graphics">Graphic work</a>
+      <a href="#portfolio" data-open="websites">Websites</a>
+      <a href="#experience">Resume</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
     </div>
-  </header><!-- End Header -->
+    <a class="btn" href="mailto:infozeeshanx@gmail.com?subject=Portfolio%20Enquiry">Let’s connect ↗</a>
+  </nav>
+</header>
 
-  <!-- ======= Hero Section ======= -->
-  <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
-    <div class="hero-container" data-aos="fade-in">
-      <h1>Zeeshan Shaikh</h1>
-      <h5>I help businesses to create their Unique Visual Identity</h5>
-      <p>I'm a <span class="typed" data-typed-items="Graphic Designer, Web Designer, Freelancer,"></span></p>
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Portfolio / Zeeshan Shaikh / India</div>
+      <h1>Brands with clarity.<br><em>Design with purpose.</em></h1>
+      <p class="lead">Senior Graphic Designer and Web Designer with 3+ years of agency experience. I build brand identities, shape campaign communication and deliver WordPress websites, bringing visual consistency from the first brief to the final output.</p>
+      <div class="actions">
+        <a class="btn" href="#portfolio" data-open="graphics">View graphic work ↘</a>
+        <a class="btn ghost" href="#portfolio" data-open="websites">View websites ↗</a>
+        <a class="btn ghost" href="#experience">Resume</a>
+      </div>
+      <div class="hero-meta"><span>Senior Graphic Designer · BNF Digital</span><span>Creative / Digital / Web</span><span>India</span></div>
     </div>
-  </section><!-- End Hero -->
+    <aside class="quick" aria-label="Quick links">
+      <a href="#portfolio" data-open="graphics"><b>Graphic design work</b><span>Logos, brand guidelines, social media, print and motion.</span><i>↗</i></a>
+      <a href="#portfolio" data-open="websites"><b>Website projects</b><span>8 websites with preview and live link.</span><i>↗</i></a>
+      <a href="#experience"><b>Resume & experience</b><span>Roles, education, skills and tools.</span><i>↗</i></a>
+      <a href="assets/Zeeshan-Shaikh-Resume.pdf" download><b>Download resume (PDF)</b><span><small>PDF</small></span><i>↓</i></a>
+    </aside>
+  </div>
+</section>
 
-  <main id="main">
+<section class="clients" aria-label="Selected client experience">
+  <div class="container"><span class="eyebrow">Selected brand experience</span>
+  <div><div><span>Novel International School</span><span>MCF</span><span>ANSEC</span><span>AutoFlow</span><span>Ruby Hall</span><span>ŠKODA</span><span>Volvo</span><span>Legacy Lifespaces</span></div></div></div>
+</section>
 
-    <!-- ======= About Section ======= -->
-    <section id="about" class="about">
-      <div class="container">
+<!-- PORTFOLIO -->
+<section class="section light" id="portfolio">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Selected work</div><h2>Portfolio.<br>By discipline.</h2></div><p class="muted">Browse graphic design by category, or open the website tab to preview each live project. Click any tile for a larger view.</p></div>
 
-        <div class="section-title">
-          <h2>About</h2>
-          <p>I'm Zeeshan Shaikh, a graphic designer with 2+ years of experience, currently working as a Social Media Designer at Mitraya Solutions. I specialize in brand identity, logo design, print materials, and social media content, with a focus on illustrations and delivering user-focused, problem-solving designs on time.</p>
+    <div class="tabs" role="tablist" aria-label="Portfolio disciplines">
+      <button class="tab active" role="tab" aria-selected="true" data-panel="graphics">Graphic design</button>
+      <button class="tab" role="tab" aria-selected="false" data-panel="websites">Websites (8)</button>
+    </div>
 
-        <div class="row">
-          <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/profile-img.jpg" class="img-fluid" alt="">
-          </div>
-          <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Graphic Designer &amp; Web Designer.</h3>
-            <p class="fst-italic">
-              I have always been passionate about art and design, and over the years, I have honed my skills in various areas of graphic design. My specialties include branding, logo design, print design, and illustration. I'm constantly looking for new ways to push my creativity and produce designs that are both beautiful and functional.
-            </p>
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>16 Feb 2001</span></li>
-                  <!-- <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li>-->
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 8788536886</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Pune, Maharashtra, India</span></li>
-                </ul>
-              </div>
-              <div class="col-lg-6">
-                <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>23</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>Graduate</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>infozeeshanx@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Job Status:</strong> <span>Open to Work</span></li>
-                </ul>
-              </div>
-            </div>
-            <p>
-              <h3>Objective</h3>
-              <p class="fst-italic">
-                My design philosophy is simple: I believe that good design should not only look great but should also solve problems and improve experiences. I take pride in creating designs that are not only aesthetically pleasing but also convey a clear message to the intended audience.
-
-I'm a detail-oriented designer who strives to produce work that is polished and refined. I believe that the little details are what make a design truly stand out and that they can often be the difference between a good design and a great one.
-
-              </p>
-            </p>
-          </div>
-        </div>
-
+    <div id="graphics" role="tabpanel">
+      <div class="filters" role="group" aria-label="Filter graphic design work">
+        <button class="filter active" data-g="all">All graphic work</button>
+        <button class="filter" data-g="logos">Logo design</button>
+        <button class="filter" data-g="guidelines">Brand guidelines</button>
+        <button class="filter" data-g="social">Social media</button>
+        <button class="filter" data-g="print">Print & collateral</button>
+        <button class="filter" data-g="motion">Motion & video</button>
       </div>
-    </section><!-- End About Section -->
-    <!-- ======= Skills Section ======= -->
-    <section id="skills" class="skills section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Skills</h2>
-          </div>
-
-        <div class="row skills-content">
-
-          <div class="col-lg-6" data-aos="fade-up">
-
-            <div class="progress">
-              <span class="skill">All Adobe Software <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Social Media Design  <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Visual Identity & Branding <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">
-                Time Management & Multitasking <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-
-            <div class="progress">
-              <span class="skill">Programming languages <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Digital Designs <i class="val">70%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Web designing <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-            
-            <div class="progress">
-              <span class="skill">
-                Collaboration & Teamwork <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-          </div>
-
+      <article class="disc" data-group="logos"><div class="disc-label">G01<h3>Logo design</h3><p>A growing collection of logo marks and identity concepts.</p><a class="blink" href="https://www.behance.net/Mack1602" target="_blank" rel="noopener">More on Behance ↗</a></div><div class="grid" data-fill="logos"></div></article>
+      <article class="disc" data-group="guidelines"><div class="disc-label">G02<h3>Brand guidelines & identity systems</h3><p>Brand manuals, typography, colour systems, visual rules and identity applications.</p><a class="blink" href="https://www.behance.net/Mack1602" target="_blank" rel="noopener">More on Behance ↗</a></div><div class="grid" data-fill="guidelines"></div></article>
+      <article class="disc" data-group="social"><div class="disc-label">G03<h3>Social media</h3><p>Client-wise social posts and larger campaign creatives.</p></div>
+        <div class="social">
+          <div class="social-nav"><button class="active" data-sp="sp-posts">Social Media Designs</button><button data-sp="sp-camp">Campaigns</button></div>
+          <div class="social-body"><div id="sp-posts" class="grid" data-fill="posts"></div><div id="sp-camp" class="grid" data-fill="campaigns" hidden></div></div>
         </div>
+      </article>
+      <article class="disc" data-group="print"><div class="disc-label">G04<h3>Print & marketing collateral</h3><p>Designed for information hierarchy, production formats and consistent brand communication.</p></div><div class="grid" data-fill="print"></div></article>
+      <article class="disc" data-group="motion"><div class="disc-label">G05<h3>Motion & video</h3><p>Video edits, motion graphics and campaign communication in moving formats.</p></div><div class="grid" data-fill="motion"></div></article>
+    </div>
 
-      </div>
-    </section><!-- End Skills Section -->
+    <div id="websites" role="tabpanel" hidden>
+      <article class="disc" style="grid-template-columns:1fr;border:0;padding-top:0">
+        <div class="disc-label">W01<h3>Website design & development</h3><p>Selected websites, listed A–Z. Click a card for a full landing-page view, or open the live site.</p></div>
+        <div class="sites" data-fill="sites"></div>
+      </article>
+    </div>
+    <p class="note">Some project tiles are image slots: replace the placeholders with approved visuals. Do not publish confidential client data without permission.</p>
+  </div>
+</section>
 
-    <!-- ======= Resume Section ======= -->
-    <section id="resume" class="resume">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Resume</h2>
-          
-        </div>
-
-        <div class="row">
-          <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Sumary</h3>
-            <div class="resume-item pb-0">
-              <h4>Zeeshan Shaikh</h4>
-              <p>A graphic designer with 2+ years of experience, currently a Social Media Designer at Mitraya Solutions. Specializes in brand identity, logo design, print materials, and social media content.</p>
-              <ul>
-                <li>Pune, Maharashtra, India</li>
-                <li>(+91) 8788536886</li>
-                <li>infozeeshanx@gmail.com</li>
-              </ul>
-            </div>
-
-            <h3 class="resume-title">Education</h3>
-            <div class="resume-item">
-              <h4>Bachelor's Degree, Graphic Design</h4>
-              <p>INSD - School of Design and Luxury - Pune, India</p>
-              <h5>Jun 2019 - Jun 2023</h5>
-              <p>Grade: 80-85%</p>
-              <p>My educational journey at INSD was nothing short of inspiring. It provided me with a solid understanding of design principles, typography, color theory, and the latest design software. I thrived in an environment that encouraged innovation and fostered collaboration with talented peers and instructors.
-                <br> 🖌️ Professional Experience:
-                During my time at INSD, I had the privilege of working on a variety of design projects that allowed me to apply classroom learning to real-world scenarios.
-              </p>
-              <p><b>Skills:</b> Graphic Design · Adobe Creative Suite · Digital Designs · Visual Identity & Branding · Web designing · Video Editing · Programming Languages · 2D Animation · Teamwork</p>
-              </div>
-              <div class="resume-item">
-              <h4>Higher Secondary School</h4>
-              <h5>2017 - 2019</h5>
-              <p>Grade: 80%
-                <br> Streams: Science
-                <br> Jalgaon, Maharashtra, India
-              </p>
-              </div>
-          </div>
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Current Experience</h3>
-            <div class="resume-item">
-              <h4>Social Media Designer</h4>
-              <p>Mitraya Solutions · Full-time
-                <br>Viman Nagar, Pune, Maharashtra 411014, India · Hybrid
-              </p>
-              <h5>Jan 2024 - Present</h5>
-              <p>As a Social Media Designer at Mitraya Solutions, I’ve enhanced brand visibility and engagement through creative and consistent social media designs. I’ve developed impactful content for high-profile clients like Ansec, AutoFlow, Skoda, and Volvo, boosting their social media presence and follower growth. I’ve also managed the Founder & CEO’s LinkedIn, ensuring a cohesive digital presence. By collaborating with marketing teams, I ensured all designs aligned with campaign strategies and brand goals. My ability to deliver high-quality, on-brand content within tight deadlines has contributed to the digital success and transformation of our clients.</p>
-              <p><b>Skills:</b> Graphic Design · Social Media Strategy · Branding & Visual Identity · Collaboration & Teamwork · Time Management & Multitasking</p>
-            </div>
-            <div class="resume-item">
-              <h4>Graphic Designer</h4>
-              <p>ICETEAMEDIA GROUP · Internship
-                <br>Bengaluru, India · Remote
-              </p>
-              <h5>May 2022 - Feb 2023</h5>
-              <p>At IceTeaMedia Group, I played a key role in shaping visual direction and developing brand identities for various clients. I contributed to creating brand guidelines, ensuring consistency across media, and designed user-centric websites for clients like KREO, Pearlure, and Audree. I produced visually captivating assets, including logos, infographics, and motion graphics, enhancing brand engagement. Collaborating with cross-functional teams, I delivered cohesive designs for projects like Opalina Soulful Jewellery and Hutch’s digital campaigns. Managing multiple projects under tight deadlines, I successfully led initiatives like the branding project for Chain Code Consulting, consistently delivering high-quality results.</p>
-              <p><b>Skills:</b> Creative Concept Development · Web Design · Proficiency in Design Tools · Collaboration & Cross-functional Teamwork · Motion Graphics & Animation · Problem-Solving & Design Optimization</p>
-              </div>
-          </div>
-        </div>
-
-      </div>
-    </section><!-- End Resume Section -->
-
-    <!-- ======= Portfolio Section ======= -->
-    <section id="portfolio" class="portfolio section-bg">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Portfolio</h2>
-          </div>
-
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">Logo</li>
-              <li data-filter=".filter-card">Brand Guidelines</li>
-              <li data-filter=".filter-web">Website Design </li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-1.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Musclera Gym Logo"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-2.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-2.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="
-                Verdeolio Olive Oil Logo"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-2.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-3.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-3.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Pearlure Logo Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-3.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Yashashvi Construction Logo Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-4.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-5.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-5.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Show Supporters Logo Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-5.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-6.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-6.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="KGRAPH Consultancy Logo Design "><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-6.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Opalina Logo Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-7.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Chaincode Brand Manual"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-8.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-9.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-9.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="HUTCH Brand Guidelines"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-9.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-10.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-10.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Belle Memoire Brand Guidelines"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-10.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-11.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-11.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="audree Brand Guideline"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-11.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-12.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-12.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="opalina Brand Guidelines"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-12.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-13.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-13.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="KREO Web Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-13.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-14.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-14.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Pearlure Web Design "><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-15.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-15.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-15.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="audree Web Design"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details-16.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Portfolio Section -->
-
-    <!-- ======= Services Section ======= -->
-    <section id="services" class="services">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Services</h2>
-          </div>
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-            <div class="icon"><i class="bi bi-briefcase"></i></div>
-            <h4 class="title"><a href="https://infozeeshan.github.io/GDzeeshanshaikh.com/#portfolio">Graphic Package</a></h4>
-            </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bi bi-card-checklist"></i></div>
-            <h4 class="title"><a href="https://drive.google.com/file/d/1dokNs4XihRNz1rNn4uu9b1_1vug03B52/view?usp=drive_link">Video Editing</a></h4>
-            </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon"><i class="bi bi-bar-chart"></i></div>
-            <h4 class="title"><a href="https://drive.google.com/file/d/1dokNs4XihRNz1rNn4uu9b1_1vug03B52/view?usp=drive_link">2D Animation </a></h4>
-            </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bi bi-binoculars"></i></div>
-            <h4 class="title"><a href="https://infozeeshan.github.io/GDzeeshanshaikh.com/portfolio-details-13.html">Web Designing</a></h4>
-            </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bi bi-brightness-high"></i></div>
-            <h4 class="title"><a href="https://infozeeshan.github.io/GDzeeshanshaikh.com/portfolio-details-8.html">Branding & Packaging </a></h4>
-            </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon"><i class="bi bi-calendar4-week"></i></div>
-            <h4 class="title"><a href="https://drive.google.com/file/d/1ZtxqqV_0O2iyIWZQDoq-TprMycK7KpZX/view?usp=drive_link">Motion Graphics</a></h4>
-            </div>
-        </div>
-
-      </div>
-    </section><!-- End Services Section -->
-    
-    <!-- ======= Contact Section ======= -->
-    <section id="contact" class="contact">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Contact</h2>
-          </div>
-
-        <div class="row" data-aos="fade-in">
-
-          <div class="col-lg-5 d-flex align-items-stretch">
-            <div class="info">
-              <div class="address">
-                <i class="bi bi-geo-alt"></i>
-                <h4>Location:</h4>
-                <p>Pune - 411052, INDIA</p>
-              </div>
-
-              <div class="email">
-                <i class="bi bi-envelope"></i>
-                <h4>Email:</h4>
-                <p>infozeeshanx@gmail.com</p>
-              </div>
-
-              <div class="phone">
-                <i class="bi bi-phone"></i>
-                <h4>Call:</h4>
-                <p>+91 8788536886</p>
-              </div>
-
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d242117.68102028992!2d73.72287970292149!3d18.524890420290458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee343!2sPune%2C%20Maharashtra%2C%20India!5e0!3m2!1sen!2sbg!4v1629358683916!5m2!1sen!2sbg" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe>
-            </div>
-
-          </div>
-
-          <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-            <form action="https://formspree.io/f/xdorowea" method="post" role="form" class="php-email-form">
-              <div class="row">
-                <div class="form-group col-md-6">
-                  <label for="name">Your Name</label>
-                  <input type="text" name="name" class="form-control" id="name" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
-                  <input type="email" class="form-control" name="email" id="email" required>
-                </div>
-              </div>
-              <div class="form-group">
-                <label for="name">Phone Number</label>
-                <input type="number" class="form-control" name="number" id="number" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Subject</label>
-                <input type="text" class="form-control" name="subject" id="subject" required>
-              </div>
-              <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
-              </div>
-              <div class="my-3">
-                <div class="loading">Loading</div>
-                <div class="error-message"></div>
-                <div class="sent-message">Your message has been sent. Thank you!</div>
-              </div>
-              <div class="text-center"><button type="submit">Send Message</button></div>
-            </form>
-          </div>
-
-        </div>
-
-      </div>
-    </section><!-- End Contact Section -->
-
-  </main><!-- End #main -->
-
-  <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <div class="copyright">
-        &copy; Copyright <strong><span>Zeeshan 2021</span></strong>
-      </div>
-      <div class="credits">
-        Designed & Develop by <a href="https://www.instagram.com/mack.1602/">Mack.1602</a>
-      </div>
-      <div class="credits">
-        All <a href="https://drive.google.com/drive/folders/1CVqT_h2Qggn_PIJ3lC6IdimJkWOEi1vN?usp=sharing">Portfolios Link</a>
+<!-- ABOUT -->
+<section class="section light" id="about" style="background:#eeede6">
+  <div class="container">
+    <div class="about">
+      <aside><div class="eyebrow">Profile</div><h2>Design craft.<br>Broader delivery.</h2><p class="muted">A designer who can take a project from visual direction to its final digital and physical touchpoints.</p></aside>
+      <div>
+        <p>I’m Zeeshan Shaikh, a Senior Graphic Designer and Web Designer with 3+ years of experience across agency teams and varied client industries. My core work covers brand identity, social media campaigns, print communication and WordPress websites.</p>
+        <p>At BNF Digital, I look after creative delivery for 4–5 active client accounts. That means translating briefs into clear visual direction, maintaining consistency across high-volume campaigns, and taking on website builds, redesigns, content updates and search optimisation. I work closely with account and content teams, coordinate client feedback and mentor junior creative team members.</p>
+        <p>My strength is the range: I can move from a logo or brand manual to a campaign feed, brochure, website page or search improvement without losing sight of the brand or the audience. I value considered design, reliable delivery and work that is useful beyond its first impression.</p>
       </div>
     </div>
-  </footer><!-- End  Footer -->
+    <div class="proof">
+      <div class="eyebrow">Selected delivery</div><h3 style="font-size:22px;margin:6px 0 0">The work behind the role</h3><p class="muted" style="font-size:13px;margin:4px 0 0">Examples from BNF Digital, December 2024–present.</p>
+      <div class="proof-grid">
+        <article><strong>481+</strong><span>Social media deliverables</span><small>Novel International School · MCF Summer Camp · BNF Digital</small></article>
+        <article><strong>4–5</strong><span>Client accounts handled at a time</span><small>Education · training · youth programmes · corporate</small></article>
+        <article><strong>8</strong><span>Websites in portfolio</span><small>Website design & development · live links</small></article>
+        <article><strong>6</strong><span>Websites with search work</span><small>SEO implementation · indexing · page optimisation</small></article>
+      </div>
+      <p class="note">The social total combines 360+ Novel deliverables, 100+ MCF Summer Camp deliverables and 21+ BNF carousels.</p>
+    </div>
+    <div class="eyebrow">Career progression / 2022—2026</div><h3 style="font-size:28px;margin:6px 0 16px">How the work has expanded</h3>
+    <div class="rail" id="rail" data-fill="career" tabindex="0" aria-label="Career milestones"></div>
+    <div class="rail-ctl"><button type="button" data-rail="-1" aria-label="Previous milestone">←</button><button type="button" data-rail="1" aria-label="Next milestone">→</button></div>
+  </div>
+</section>
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+<!-- RESUME -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Resume / Experience</div><h2>Where I’ve<br>made the work.</h2></div><div><a class="btn" href="assets/Zeeshan-Shaikh-Resume.pdf" download>Download resume ↓</a></div></div>
+    <div class="resume-card"><div><b>ATS-friendly resume (PDF)</b><p>A clean, single-column, text-based resume built from this portfolio, formatted so applicant tracking systems can read it.</p></div><div class="actions" style="margin:0"><a class="btn" href="assets/Zeeshan-Shaikh-Resume.pdf" download>Download PDF ↓</a><button class="btn ghost" id="resumeToggle" type="button" aria-expanded="false">Preview resume</button></div></div>
+    <div id="resumeView" hidden><iframe data-src="assets/Zeeshan-Shaikh-Resume.pdf#view=FitH" title="Resume preview"></iframe></div>
+    <article class="job"><div class="job-date">DEC 2024 — PRESENT<br>BNF DIGITAL<br><span class="small">Pune, India</span></div><div><h3>Senior Graphic Designer</h3><div class="job-co">WordPress & Web Design</div><p class="job-intro">Creative and digital delivery across education, professional training, experiential programmes and corporate brands.</p><div class="hl-grid"><div><b>Account ownership</b><span>4–5 active client accounts, coordinating priorities, briefs, feedback and delivery with content and account teams.</span></div><div><b>Brand & campaign design</b><span>Brochures, pamphlets, banners, standees, merchandise, stationery, social campaigns and repeatable design systems.</span></div><div><b>Websites & search</b><span>Website design and development projects, plus SEO-related implementation across six websites, including indexing and page optimisation.</span></div><div><b>Team contribution</b><span>Mentoring a junior graphic designer and video editor, improving handoffs and supporting creative direction under tight timelines.</span></div><div><b>Additional delivery</b><span>Monthly content calendars, admission and event campaigns, client presentations, video editing and BNF Digital’s internal brand work.</span></div></div><p class="small">Selected account work includes Novel International School, MCF, Angel School, Maharashtra Talent Hub, Savita Travis, Premier Sales Agencies and Royal International School.</p></div></article>
+    <article class="job"><div class="job-date">JAN 2024 — DEC 2024<br>MITRAYA SOLUTIONS<br><span class="small">Viman Nagar, Pune</span></div><div><h3>Social Media Designer</h3><div class="job-co">Multi-brand social communication</div><p class="job-intro">Designed social-first communication for clients across technology, automotive, healthcare, jewellery, property and professional services.</p><div class="hl-grid"><div><b>Client brands</b><span>Ansec, AutoFlow Technologies, Equator, Infoworld, Jyotichand Bhaichand Jewellers, Legacy Lifespaces, Ruby Hall Hospital, Škoda and Volvo.</span></div><div><b>Campaign execution</b><span>Static posts, carousel designs and consistent brand content for multiple social platforms.</span></div><div><b>Collaboration</b><span>Supported the Founder & CEO’s LinkedIn presence and worked with marketing teams to align design with campaign goals and brand direction.</span></div></div></div></article>
+    <article class="job"><div class="job-date">MAY 2022 — FEB 2023<br>ICETEAMEDIA GROUP<br><span class="small">Bengaluru, India</span></div><div><h3>Graphic Designer</h3><div class="job-co">Brand identity, web and campaign design</div><div class="hl-grid"><div><b>Brand systems</b><span>Logo development, brand guidelines and identity applications for client projects.</span></div><div><b>Web design</b><span>Website design projects for KREO, Pearlure and Audree.</span></div><div><b>Campaign assets</b><span>Illustrations, infographics and motion graphics, with project contributions for Opalina Soulful Jewellery, Hutch and Chain Code Consulting.</span></div></div></div></article>
+    <article class="job"><div class="job-date">MAR 2022 — APR 2022<br>SELECT MEDIA<br><span class="small">Pune, India</span></div><div><h3>Graphic Designer</h3><div class="job-co">Print, social media and logo design</div><div class="hl-grid"><div><b>Design output</b><span>Print materials, social media creatives and logo design aligned with client requirements.</span></div><div><b>Reported campaign result</b><span>LinkedIn profile records 20% higher social interaction and 15% follower growth during this role.</span></div></div></div></article>
+  </div>
+</section>
 
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/purecounter/purecounter.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/typed.js/typed.min.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+<section class="section light" id="education">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Education</div><h2>Learning foundation.</h2></div></div>
+    <div class="edu">
+      <article><div class="eyebrow">2017 — 2019</div><h3>Higher Secondary School</h3><p>Science stream · Jalgaon, Maharashtra, India</p></article>
+      <article><div class="eyebrow">2019 — 2023</div><h3>Bachelor's Degree, Graphic Design</h3><p>INSD – School of Design and Luxury, Pune, India</p>
+        <ul class="learn"><li>Design foundations: elements of design, colour, geometry, sketching and drawing</li><li>Typography, layout, poster and publication design</li><li>Branding: logo design and visual identity systems</li><li>Digital and social media design, photography and design thinking</li><li>Motion / title-sequence basics and a final graduation project</li></ul></article>
+      <article><div class="eyebrow">SEPT 2025 — NOV 2025</div><span class="badge">✦ CERTIFICATION COURSE</span><h3>WordPress &amp; Elementor — Beginner to Expert</h3><p>Complete WordPress development course covering Elementor page building, theme customisation, plugin management, responsive design and website deployment.</p></article>
+    </div>
+  </div>
+</section>
 
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+<section class="section" id="skills">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Toolkit</div><h2>Skills & tools.</h2></div><p class="muted">Core disciplines, production tools and delivery skills developed through agency projects and continued practice.</p></div>
+    <div class="tools" data-fill="tools"></div>
+  </div>
+</section>
 
+<section class="section" id="services" style="background:#0d1115">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Services</div><h2>One creative practice.<br>Two connected disciplines.</h2></div><p class="muted">From the first visual idea to the finished digital experience, I bring design, content and web delivery together.</p></div>
+    <div class="svc" data-fill="services"></div>
+    <p class="small" style="margin-top:22px">Scope varies by project. I work across design, implementation and coordination, and collaborate with specialist teams where a project needs it.</p>
+  </div>
+</section>
+
+<section class="section light" id="approach" style="background:#f0f0e9">
+  <div class="container">
+    <div class="head"><div><div class="eyebrow">Process</div><h2>Clear thinking.<br>Considered delivery.</h2></div><p class="muted">A simple framework keeps every brief moving in the right direction, whether the output is a brand system, a campaign or a website.</p></div>
+    <div class="steps" data-fill="steps"></div>
+    <p class="note"><strong>One connected workflow.</strong> The steps flex to the project. A social campaign may move quickly from direction to delivery, while a website needs more time for structure, implementation and testing.</p>
+  </div>
+</section>
+
+<section class="section light" id="contact">
+  <div class="container">
+    <div class="contact">
+      <div><div class="eyebrow">Contact</div><h2>Prefer to connect<br>over email?</h2><p class="lead">For roles, collaborations and project enquiries, email is the best way to reach me. I’ll be happy to share relevant work and discuss the details.</p><a class="btn" href="mailto:infozeeshanx@gmail.com?subject=Portfolio%20Enquiry">Email Zeeshan ↗</a></div>
+      <div class="links">
+        <a href="mailto:infozeeshanx@gmail.com">✉ &nbsp; infozeeshanx@gmail.com</a>
+        <a href="https://www.linkedin.com/in/zeeshan-shaikh-5540aa21b" target="_blank" rel="noopener">↗ &nbsp; LinkedIn profile</a>
+        <a href="https://www.behance.net/Mack1602" target="_blank" rel="noopener">✦ &nbsp; Behance — Selected creative projects</a>
+        <a href="https://linktr.ee/Zeeshan.1602" target="_blank" rel="noopener">↗ &nbsp; All professional links</a>
+        <div>⌖ &nbsp; Maharashtra, India</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="container"><span>© <span id="year"></span> Zeeshan Shaikh</span><span>Designed with intent · Built for the web</span><a href="#home">Back to top ↑</a></div></footer>
+
+<div class="reach" id="reach">
+  <div class="reach-panel" id="reachPanel" hidden><b>Let’s talk about your project or role</b>
+    <a href="mailto:infozeeshanx@gmail.com?subject=Portfolio%20Enquiry">✉ Email me</a>
+    <a href="https://www.linkedin.com/in/zeeshan-shaikh-5540aa21b" target="_blank" rel="noopener">↗ LinkedIn</a>
+    <a href="https://www.behance.net/Mack1602" target="_blank" rel="noopener">✦ Behance portfolio</a>
+    <a href="assets/Zeeshan-Shaikh-Resume.pdf" download>↓ Download resume</a></div>
+  <button class="reach-btn" id="reachBtn" type="button" aria-expanded="false" aria-controls="reachPanel">Reach me ↗</button>
+</div>
+
+<div id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project preview">
+  <div class="backdrop"></div>
+  <div class="dialog">
+    <button class="close" aria-label="Close preview">✕</button>
+    <div class="m-url" id="mUrl" hidden></div>
+    <div class="m-tabs" id="mTabs" hidden><button type="button" class="on" data-v="live">Live site</button><button type="button" data-v="shot">Page preview</button><span class="m-hint">Blank? That site blocks embedding. Use “Visit live website”.</span></div>
+    <div class="m-media" id="mMedia"></div>
+    <div class="m-info"><div><span class="m-tag" id="mTag"></span><h3 id="mTitle"></h3><p id="mDesc"></p></div><a class="btn" id="mVisit" target="_blank" rel="noopener" hidden>Visit live website ↗</a></div>
+  </div>
+</div>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- DATA ---------- */
+// Websites: add new ones here. Optional 3rd value = your own screenshot path, e.g. 'assets/websites/mcf.jpg'
+const siteList=[
+  ['Angel School','https://angelschoolspune.com/'],
+  ['BNF Digital','https://bnfdigital.com/'],
+  ['KREO','https://kreo.in/','','Website design project for KREO, a design and branding agency in Bangalore, created during my time at IceTeaMedia Group.'],
+  ['MCF','https://mcfcamp.in/'],
+  ['Novel International School','https://novelinternationalschool.com/home-new/'],
+  ['Premier Sales Agencies','https://premiersalesagencies.com/'],
+  ['Royal International School','https://royalintschool.com/'],
+  ['Savita Travis','https://savitatravis.com/']
+];
+// Screenshot sources are tried in order: your own image, then two free screenshot services.
+const mc=(u,full)=>`https://api.microlink.io/?url=${encodeURIComponent(u)}&screenshot=true&meta=false&embed=screenshot.url&viewport.width=1280&viewport.height=${full?2600:800}`;
+const th=(u,full)=>`https://image.thum.io/get/${full?'width/1280/crop/2600/':'width/900/crop/563/'}noanimate/${u}`;
+const og=u=>`https://api.microlink.io/?url=${encodeURIComponent(u)}&embed=image.url`;
+// tries each source in turn (skips on error, tiny placeholder images or a slow response)
+function loadChain(img,srcs,fail,ms=8000){let i=0,t;const next=()=>{clearTimeout(t);if(i>=srcs.length)return fail();img.src=srcs[i++];t=setTimeout(next,ms)};img.onerror=next;img.onload=()=>{if(img.naturalWidth&&img.naturalWidth<120)return next();clearTimeout(t)};next()}
+// last resort: show the live site itself, scaled down, as the thumbnail
+function liveThumb(box,p){
+  box.style.animation='none';
+  box.innerHTML=`<div class="live"><iframe src="${esc(p.url)}" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></div>`;
+  const live=$('.live',box),f=$('iframe',live),fit=()=>{f.style.transform=`scale(${live.clientWidth/1280})`};
+  fit();if('ResizeObserver' in window)new ResizeObserver(fit).observe(live);
+}
+const host=u=>new URL(u).hostname.replace(/^www\./,'');
+const P=(title,desc,tag,ph,ph2,img)=>({title,desc,tag,ph,ph2,img});
+const data={};
+data.sites=siteList.slice().sort((a,b)=>a[0].localeCompare(b[0])).map(([n,u,t,d])=>({kind:'site',title:n,url:u,tag:'Website design & development',desc:d||`Website design and development for ${n}. Open the live site to explore every page.`,thumb:[t,mc(u),th(u),og(u)].filter(Boolean),full:[t,th(u,1),mc(u,1)].filter(Boolean)}));
+const logoDesc=['A unique, scalable logo mark designed for a modern brand identity system.','Minimalist logo design focusing on bold typography and negative space.','A playful yet professional logo concept tailored for a creative agency.','Corporate logo designed to convey trust and stability.','Elegant monogram logo for a luxury lifestyle brand.','Dynamic logo system that adapts across various digital touchpoints.'];
+data.logos=logoDesc.map((d,i)=>P(`Logo identity / Project 0${i+1}`,d,'Logo design',`LOGO 0${i+1}`,'ADD PROJECT IMAGE',i?'':'https://raw.githubusercontent.com/InfoZeeshan/GDzeeshanshaikh.com/main/assets/img/portfolio/portfolio-1.jpg'));
+data.guidelines=[P('Brand guidelines / Project 01','Comprehensive brand manual documenting typography, color palette, and usage rules.','Brand manual','GUIDE 01','ADD MANUAL COVER'),P('Brand guidelines / Project 02','Identity system showcasing logo variations and spacing guidelines.','Identity system','GUIDE 02','ADD MANUAL SPREAD'),P('Brand applications / Project 03','Mockups showing brand identity applied to stationery and merchandise.','Identity system','GUIDE 03','ADD IDENTITY MOCKUP'),P('Brand applications / Project 04','Digital brand guidelines covering social media templates and web assets.','Identity system','GUIDE 04','ADD IDENTITY MOCKUP')];
+const SB='https://raw.githubusercontent.com/InfoZeeshan/GDzeeshanshaikh.com/main/assets/img/Portfolio%20Updated/01%20Graphic%20design/Social%20media/';
+// Add more images per client here: 'Client':['Folder/file.jpg', ...]
+const sImg={'Ansec':['Ansec/3.jpg'],'Skoda':['Skoda/4.jpg'],'Jeevansparsh':['Jeevansparsh/5.jpg','Jeevansparsh/6.jpg','Jeevansparsh/7.jpg'],'Legacy Lifespaces':['Legacy%20Lifespaces/8.jpg','Legacy%20Lifespaces/9.jpg'],'Ruby Hall Clinic':['Ruby%20Hall%20Clinic/11.jpg','Ruby%20Hall%20Clinic/12.jpg'],'Volvo':['Volvo/13.jpg'],'AMJ':['AMJ/AMJ.jpg']};
+data.posts=[['Ansec','ANSEC','Corporate social media design for Ansec, focusing on technology and enterprise solutions.'],['Skoda','SKODA','Automotive campaign creative highlighting Skoda’s latest vehicle features.'],['Jeevansparsh','JEEVANSPARSH','Healthcare communication focusing on wellness and patient care.'],['Legacy Lifespaces','LEGACY','Real estate showcase highlighting premium property visuals.'],['Ruby Hall Clinic','RUBY HALL','Medical awareness post designed for Ruby Hall Clinic Pune.'],['Volvo','VOLVO','Premium automotive design emphasizing safety and luxury.'],['AMJ','AMJ','Bold brand statement post designed for AMJ.'],['BNF','BNF','Corporate social media asset for BNF Digital’s internal branding.'],['MCF','MCF','Event and programme promotion for MCF experiential campaigns.'],['Novel International School','NOVEL','Admissions and event communication for Novel International School.'],['PCCCS','PCCCS','Organization announcement design for PCCCS.'],['Pratibha Int. Business Mgmt','PIBM','Educational highlights and course promotions.'],['Pratibha International School','PRATIBHA','School event and achievement showcase.'],['Pratibha Skill Dev. Center','PSDC','Skill development course promotion.']].flatMap(([n,ph,d])=>{const im=sImg[n];return im?im.map((f,i)=>P(`${n} / Post${im.length>1?' '+(i+1):''}`,d,'Instagram',ph,'ADD POST',SB+f)):[P(`${n} / Social Post`,d,'Instagram',ph,'ADD POST')]});
+const CB='https://raw.githubusercontent.com/InfoZeeshan/GDzeeshanshaikh.com/main/assets/img/Portfolio%20Updated/01%20Graphic%20design/Campaigns/';
+// To add a campaign: upload the image to the Campaigns folder and add its exact file name here.
+const campFiles=["ADMISSIONS OPEN for AY 2027-28! (Junior & Senior KG).jpg", "Admissions Open for 2024-25!.jpg", "Admissions Open for 2025-26.jpg", "Admissions Open for AY 2025–26!.jpg", "Admissions for 2026–27 are now open, from Nursery to Std XI.jpg", "Confused After 12th Let PCCCS Guide Your Future.jpg", "Junior & Senior KG  Admissions Open AY 2027-28 1.jpg", "Junior & Senior KG  Admissions Open AY 2027-28 2.jpg", "Junior & Senior KG  Admissions Open AY 2027-28 3.jpg", "Junior & Senior KG  Admissions Open AY 2027-28 4.jpg", "Junior & Senior KG  Admissions Open AY 2027-28.jpg", "Pratibha International School & Junior College in Somatane,.jpg", "Pre-Primary Section (AY 2026–27.jpg", "Secure Your Seat for 2025–26 Admissions.jpg", "World Mental Health Day  Take Care of Yourself.jpg", "admissions Open for 2025-26!.jpg"];
+data.campaigns=campFiles.map(f=>{const t=f.replace(/\.jpe?g$/i,'').replace(/\s+/g,' ').trim();return P(t,'Campaign creative design.','Campaign','CAMPAIGN','VIEW IMAGE',CB+encodeURIComponent(f))});
+data.print=[P('Brochures & catalogues','Editorial print layout designed for product catalogues and company brochures.','Editorial print','PRINT 01','BROCHURE / IMAGE SLOT'),P('Banners & standees','Large format print design for events and retail displays.','Large format','PRINT 02','BANNER / STANDEE'),P('Invitations & event collateral','Elegant invitation design for corporate and private events.','Print design','PRINT 03','INVITATION DESIGN'),P('Pamphlets & stationery','Branded stationery suite including letterheads, envelopes, and pamphlets.','Brand collateral','PRINT 04','PAMPHLET / STATIONERY')];
+data.motion=[P('Social video / Campaign 01','Short-form video content designed for social media engagement and brand awareness.','Video editing','MOTION 01','ADD VIDEO COVER'),P('Motion graphic / Project 02','Animated motion graphics used to explain complex services.','Motion design','MOTION 02','ADD MOTION FRAME')];
+// BEHANCE: paste project links here and the cards fill themselves (image is pulled from the project page).
+// Format: ['Project title','https://www.behance.net/gallery/...', 'optional direct image URL']
+const bLogos=[
+  ['YASHASVI Construction: Logo & Brand Identity Design','https://www.behance.net/gallery/181597897/YASHASVI-Construction-Logo-Brand-identity-Design'],
+  ['Verdeolio: Olive Oil Branding','https://www.behance.net/gallery/164494639/Verdeolio-Olive-Oil-Branding']
+], bGuides=[];
+const bCards=(arr,tag)=>arr.map(([t,u,img])=>({title:t,desc:`${t}. Full project on Behance.`,tag,ph:t,ph2:'VIEW ON BEHANCE',link:u,img:img||`https://api.microlink.io/?url=${encodeURIComponent(u)}&embed=image.url`}));
+if(bLogos.length)data.logos=[...bCards(bLogos,'Logo design'),...data.logos.filter(l=>l.img)];
+if(bGuides.length)data.guidelines=bCards(bGuides,'Brand guidelines');
+const store=[];
+
+/* ---------- RENDER ---------- */
+function card(p){
+  const i=store.push(p)-1;
+  if(p.kind==='site'){
+    return `<div class="site" role="button" tabindex="0" aria-haspopup="dialog" data-i="${i}">
+      <div class="bar"><i></i><i></i><i></i><em>${esc(host(p.url))}</em></div>
+      <div class="shot"><img alt="${esc(p.title)} website preview" decoding="async" data-i="${i}"></div>
+      <div class="site-info"><div><h4>${esc(p.title)}</h4><small>${esc(host(p.url))}</small></div><b>Preview ↗</b></div></div>`;
+  }
+  const vis=p.img?`<img src="${esc(p.img)}" alt="${esc(p.title)}" loading="lazy" decoding="async">`:`<div class="placeholder"><b>${esc(p.ph)}</b>${esc(p.ph2)}</div>`;
+  return `<div class="project" role="button" tabindex="0" aria-haspopup="dialog" data-i="${i}"><div class="visual">${vis}</div><div class="cap"><h4>${esc(p.title)}</h4><span>${esc(p.tag)}</span></div></div>`;
+}
+$$('[data-fill]').forEach(el=>{const k=el.dataset.fill;if(data[k])el.innerHTML=data[k].map(card).join('')});
+
+// If a screenshot fails to load, show a clean fallback instead of a broken image
+$$('.shot img').forEach(img=>{const p=store[+img.dataset.i];img.addEventListener('load',()=>{if(img.naturalWidth>=120){p.ok=img.currentSrc||img.src;img.parentNode.style.animation='none'}});loadChain(img,p.thumb,()=>liveThumb(img.parentNode,p))});
+$$('.project .visual img').forEach(im=>im.addEventListener('error',()=>{const p=store[+im.closest('.project').dataset.i];im.parentNode.innerHTML=`<div class="placeholder"><b>${esc(p.ph)}</b>${esc(p.ph2)}</div>`}));
+
+const services=[['A / Graphic design','Visual systems and communication built around the brand.',[['Brand identity & guidelines','Logo systems, brand manuals and consistent identity applications.',['Logo design','Brand manuals','Identity systems']],['Social media & campaigns','Platform-ready content that gives campaigns a clear, recognisable visual voice.',['Static posts','Carousels','Campaigns','Content calendars']],['Print, presentations & motion','Thoughtful communication across print, business materials and moving image.',['Brochures','Catalogues','Presentations','Video editing']]]],['B / Websites & search','Useful, maintainable websites with a stronger search foundation.',[['Website design & development','Responsive website builds, page design and front-end implementation.',['WordPress','Elementor','Landing pages','Responsive UI']],['Website management','Ongoing content updates, page improvements and practical site maintenance.',['Content updates','UI improvements','Maintenance']],['SEO, AEO & GEO foundations','On-page improvements and technical basics that help content become easier to discover.',['SEO setup','Indexing','Page optimisation','Search reporting']]]]];
+$('[data-fill=services]').innerHTML=services.map(([t,d,rows])=>`<section><header class="svc-head"><h3>${t}</h3><p>${d}</p></header>${rows.map(([h,p,tags])=>`<article class="row"><h4>${h}</h4><p>${p}</p><div class="tags">${tags.map(x=>`<span>${x}</span>`).join('')}</div></article>`).join('')}</section>`).join('');
+
+$('[data-fill=steps]').innerHTML=[['Understand','Clarify the brief, audience, goals, content and constraints.','Brief · Context · Research'],['Plan the direction','Set the concept, structure, visual language and priorities.','Strategy · Structure · References'],['Design','Develop the identity, layouts or interface with consistency.','Visuals · Layouts · Systems'],['Build & produce','Prepare final artwork, implement pages or produce content.','Artwork · WordPress · Content'],['Review & refine','Check details, incorporate feedback and test across devices.','Feedback · QA · Responsive checks'],['Deliver & support','Publish or hand over clean files, then support updates where needed.','Launch · Handover · Ongoing care']].map(([h,p,s],i)=>`<article class="step"><span>0${i+1}</span><h3>${h}</h3><p>${p}</p><small>${s}</small></article>`).join('');
+
+$('[data-fill=tools]').innerHTML=[['Brand identity','Logo systems · guidelines · applications'],['Graphic design','Visual communication · art direction'],['Social media design','Feed systems · carousels · campaigns'],['Print & editorial','Brochures · catalogues · collateral'],['WordPress','Website builds · content management'],['Elementor','Responsive page layouts'],['Website UI','Redesigns · improvements · QA'],['SEO fundamentals','On-page work · indexing · optimisation'],['AEO & GEO','Content structure · search readiness'],['Adobe Creative Suite','Design and production'],['Sketch','Interface and visual design'],['Final Cut Pro','Video editing'],['Motion graphics','Campaign and social formats'],['Content planning','Monthly calendars · publishing'],['Client coordination','Briefs · feedback · approvals'],['Creative leadership','Mentoring · review · prioritisation']].map(([a,b])=>`<div class="tool">${a}<small>${b}</small></div>`).join('');
+
+$('[data-fill=career]').innerHTML=[['2022','Visual design foundation','Select Media · Graphic Designer',['Print layouts and social media creatives','Logo design and client-facing design support','Early agency experience across varied briefs']],['2022—23','Identity & web design','IceTeaMedia Group · Graphic Designer',['Brand guidelines, logos and identity applications','Website design for KREO, Pearlure and Audree','Infographics, illustrations and motion graphics','Campaign and branding work for Hutch, Opalina and Chain Code Consulting']],['2024','Multi-brand campaign design','Mitraya Solutions · Social Media Designer',['Social posts and carousels across technology, healthcare, automotive, jewellery and property brands','Creative support for Ansec, AutoFlow, Equator, Infoworld, Ruby Hall Hospital, Škoda and Volvo, among others','Founder & CEO LinkedIn content and marketing-team collaboration']],['2024—26','Creative & digital ownership','BNF Digital · Senior Graphic Designer | WordPress & Web Design',['4–5 concurrent client accounts and high-volume creative delivery','Branding, print, social campaigns and reusable design systems','Website builds, redesigns, management and search optimisation','Content planning, presentations, client coordination and team mentoring']]].map(([y,h,r,l])=>`<article><span class="yr">${y}</span><h4>${h}</h4><p><b>${r}</b></p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+$$('[data-rail]').forEach(b=>b.addEventListener('click',()=>$('#rail').scrollBy({left:+b.dataset.rail*354,behavior:'smooth'})));
+
+/* ---------- TABS, FILTERS ---------- */
+function openTab(id){
+  $$('.tab').forEach(t=>{const on=t.dataset.panel===id;t.classList.toggle('active',on);t.setAttribute('aria-selected',on)});
+  ['graphics','websites'].forEach(p=>{$('#'+p).hidden=p!==id});
+}
+$$('.tab').forEach(t=>t.addEventListener('click',()=>openTab(t.dataset.panel)));
+// Any link with data-open switches the portfolio tab before scrolling
+$$('[data-open]').forEach(a=>a.addEventListener('click',()=>{openTab(a.dataset.open);$('#navLinks').classList.remove('open')}));
+if(location.hash==='#websites'){openTab('websites');setTimeout(()=>$('#portfolio').scrollIntoView(),50)}
+$$('.filter').forEach(b=>b.addEventListener('click',()=>{
+  $$('.filter').forEach(x=>x.classList.toggle('active',x===b));
+  $$('[data-group]').forEach(g=>{g.hidden=b.dataset.g!=='all'&&g.dataset.group!==b.dataset.g});
+}));
+$$('.social-nav button').forEach(b=>b.addEventListener('click',()=>{
+  $$('.social-nav button').forEach(x=>x.classList.toggle('active',x===b));
+  ['sp-posts','sp-camp'].forEach(id=>{$('#'+id).hidden=id!==b.dataset.sp});
+}));
+
+/* ---------- MODAL ---------- */
+const modal=$('#modal'),mMedia=$('#mMedia'),mUrl=$('#mUrl'),mVisit=$('#mVisit');
+let lastFocus=null;
+let cur=null;
+const mTabs=$('#mTabs');
+function showView(v){
+  const p=cur;mMedia.scrollTop=0;
+  $$('#mTabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));
+  if(v==='live'){mMedia.innerHTML=`<iframe src="${esc(p.url)}" title="${esc(p.title)} live website" loading="lazy"></iframe>`;return}
+  // show the thumbnail that is already loaded straight away, then swap in the taller capture
+  const quick=p.ok?`<img src="${esc(p.ok)}" alt="${esc(p.title)} preview">`:'';
+  mMedia.innerHTML=`<div class="m-load">Loading full page…</div>`+quick;
+  const img=new Image();img.alt=`${p.title} landing page`;
+  img.addEventListener('load',()=>{if(img.naturalWidth>=120&&cur===p&&!$('iframe',mMedia))mMedia.replaceChildren(img)});
+  loadChain(img,p.full,()=>{const l=$('.m-load',mMedia);if(cur===p&&l)l.textContent=quick?'Showing quick preview. Use “Live site” for the full page.':'Preview unavailable. Use “Live site” or visit the website.'},12000);
+}
+const warmed=new Set();
+document.addEventListener('mouseover',e=>{const c=e.target.closest('.site');if(!c)return;const p=store[+c.dataset.i];if(p&&!warmed.has(p)){warmed.add(p);new Image().src=p.full[0]}});
+$$('#mTabs button').forEach(b=>b.addEventListener('click',()=>showView(b.dataset.v)));
+function openModal(el){
+  const p=store[+el.dataset.i];if(!p)return;
+  cur=p;lastFocus=el;
+  $('#mTitle').textContent=p.title;$('#mDesc').textContent=p.desc;$('#mTag').textContent=p.tag;
+  mMedia.className='m-media';
+  if(p.kind==='site'){
+    mUrl.hidden=false;mUrl.textContent=p.url;mTabs.hidden=false;
+    mVisit.hidden=false;mVisit.href=p.url;mVisit.textContent='Visit live website ↗';
+    showView('live');
+  }else{
+    mUrl.hidden=true;mTabs.hidden=true;
+    if(p.link){mVisit.hidden=false;mVisit.href=p.link;mVisit.textContent='View on Behance ↗'}else mVisit.hidden=true;
+    if(p.img){mMedia.classList.add('logo');mMedia.innerHTML=`<img src="${esc(p.img)}" alt="${esc(p.title)}">`}
+    else mMedia.innerHTML=`<div class="placeholder"><b>${esc(p.ph)}</b>${esc(p.ph2)}</div>`;
+  }
+  modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';$('.close').focus();
+}
+function closeModal(){cur=null;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';mMedia.innerHTML='';lastFocus&&lastFocus.focus()}
+document.addEventListener('click',e=>{const c=e.target.closest('.project,.site');if(c)openModal(c)});
+document.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('.project,.site')){e.preventDefault();openModal(e.target)}
+  if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();
+});
+$('.close').addEventListener('click',closeModal);$('.backdrop').addEventListener('click',closeModal);
+
+/* ---------- NAV ---------- */
+const topbar=$('.topbar');
+addEventListener('scroll',()=>topbar.classList.toggle('scrolled',scrollY>24),{passive:true});
+const menu=$('#menuToggle'),links=$('#navLinks');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Close navigation':'Open navigation')});
+$$('#navLinks a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+$('#year').textContent=new Date().getFullYear();
+const rt=$('#resumeToggle');
+rt.addEventListener('click',()=>{const v=$('#resumeView'),f=$('iframe',v);const o=v.hidden;v.hidden=!o;rt.setAttribute('aria-expanded',o);rt.textContent=o?'Hide preview':'Preview resume';if(o&&!f.src)f.src=f.dataset.src});
+const rb=$('#reachBtn'),rp=$('#reachPanel');
+const setReach=o=>{rp.hidden=!o;rb.setAttribute('aria-expanded',o);rb.textContent=o?'Close ✕':'Reach me ↗'};
+rb.addEventListener('click',()=>setReach(rp.hidden));
+document.addEventListener('click',e=>{if(!rp.hidden&&!$('#reach').contains(e.target))setReach(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setReach(false)});
+</script>
 </body>
-
 </html>
